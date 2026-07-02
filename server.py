@@ -1,7 +1,7 @@
 import socket
 
 
-def server_socket():
+def server_app():
     port = int(input('port ul server'))
     while port<0 or port>10000:
         print("introduceti va rog un port ok")
@@ -26,6 +26,6 @@ def server_socket():
             continue
         print(f"am receptionat {data}")
         trimit=input('-> ')
-        conn.sendall(data.encode())
+        conn.sendall(trimit.encode())
     conn.close()
     server_socker.close()
